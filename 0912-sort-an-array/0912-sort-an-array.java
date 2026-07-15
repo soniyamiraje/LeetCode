@@ -1,50 +1,44 @@
 class Solution {
     public int[] sortArray(int[] nums) {
-        mergeSort(nums, 0, nums.length - 1);
-        
+        quickSort(nums, 0, nums.length - 1);
+
         return nums;
     }
 
-    public void mergeSort(int[] nums, int si, int ei){
-        if(si >= ei){
+    public void quickSort(int[] nums, int si, int ei) {
+        if (si >= ei) {
             return;
         }
 
-        int mid = si + (ei - si) / 2;
-        mergeSort(nums, si, mid);
-        mergeSort(nums, mid + 1, ei);
-        merge(nums, si, mid, ei);
+        Random random = new Random();
+        int randomIndex = random.nextInt(ei - si + 1) + si;
+        int temp = nums[randomIndex];
+        nums[randomIndex] = nums[ei];
+        nums[ei] = temp;
+        int pvtIdx = partition(nums, si, ei);
+        quickSort(nums, si, pvtIdx - 1);
+        quickSort(nums, pvtIdx + 1, ei);
     }
 
-    public void merge(int[] arr, int si, int mid, int ei){
-        int[] temp = new int[ei - si + 1];
-        int i = si;
-        int j = mid + 1;
-        int k = 0;
+    public int partition(int[] nums, int si, int ei) {
+        int pivot = nums[ei];
+        int i = si - 1;
 
-        while(i <= mid && j <= ei){
-            if(arr[i] < arr[j]){
-                temp[k] = arr[i];
-                i++; k++;
-            }
-            else {
-                temp[k] = arr[j];
-                j++; k++;
+        for (int j = si; j < ei; j++) {
+            if (nums[j] < pivot) {
+                i++;
+                int temp = nums[j];
+                nums[j] = nums[i];
+                nums[i] = temp;
             }
         }
 
-        while(i <= mid){
-            temp[k] = arr[i];
-            i++; k++;
-        }
+        i++;
+        int temp = pivot;
+        nums[ei] = nums[i];
+        nums[i] = temp;
 
-        while(j <= ei){
-            temp[k] = arr[j];
-            j++; k++;
-        }
-
-        for(k = 0, i = si; k < temp.length; k++, i++){
-            arr[i] = temp[k];
-        }
+        return i;
     }
+
 }
