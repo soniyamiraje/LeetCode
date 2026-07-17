@@ -57,5 +57,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [2469-convert-the-temperature](https://github.com/samTheJavaDev/LeetCode/tree/master/2469-convert-the-temperature) |
 | [2652-sum-multiples](https://github.com/samTheJavaDev/LeetCode/tree/master/2652-sum-multiples) |
 <!---LeetCode Topics End-->
