@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/samTheJavaDev/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0912-sort-an-array](https://github.com/samTheJavaDev/LeetCode/tree/master/0912-sort-an-array) |
 | [1929-concatenation-of-array](https://github.com/samTheJavaDev/LeetCode/tree/master/1929-concatenation-of-array) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/samTheJavaDev/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2942-find-words-containing-character](https://github.com/samTheJavaDev/LeetCode/tree/master/2942-find-words-containing-character) |
 ## Divide and Conquer
 |  |
@@ -50,9 +51,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/samTheJavaDev/LeetCode/tree/master/1929-concatenation-of-array) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/samTheJavaDev/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## String
 |  |
 | ------- |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/samTheJavaDev/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2942-find-words-containing-character](https://github.com/samTheJavaDev/LeetCode/tree/master/2942-find-words-containing-character) |
 ## Math
 |  |
