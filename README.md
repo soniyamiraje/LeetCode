@@ -54,4 +54,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2942-find-words-containing-character](https://github.com/samTheJavaDev/LeetCode/tree/master/2942-find-words-containing-character) |
+## Math
+|  |
+| ------- |
+| [2652-sum-multiples](https://github.com/samTheJavaDev/LeetCode/tree/master/2652-sum-multiples) |
 <!---LeetCode Topics End-->
