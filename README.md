@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/samTheJavaDev/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/samTheJavaDev/LeetCode/tree/master/0088-merge-sorted-array) |
+| [0238-product-of-array-except-self](https://github.com/samTheJavaDev/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0912-sort-an-array](https://github.com/samTheJavaDev/LeetCode/tree/master/0912-sort-an-array) |
 | [1929-concatenation-of-array](https://github.com/samTheJavaDev/LeetCode/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/samTheJavaDev/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -62,4 +63,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2469-convert-the-temperature](https://github.com/samTheJavaDev/LeetCode/tree/master/2469-convert-the-temperature) |
 | [2652-sum-multiples](https://github.com/samTheJavaDev/LeetCode/tree/master/2652-sum-multiples) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/samTheJavaDev/LeetCode/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
