@@ -1,16 +1,16 @@
 class Solution {
     public int diagonalSum(int[][] matrix) {
         int sum = 0;
-        for(int i = 0; i < matrix.length; i++){
-            for(int j = 0; j < matrix.length; j++){
-                if(i == j)
-                    sum += matrix[i][j];
+        for (int i = 0; i < matrix.length; i++) {
 
-                if(i + j == matrix.length - 1 && i != j)
-                    sum += matrix[i][j];
-            }
+            //primary diagonal
+            sum += matrix[i][i];
+
+            //seconadary diagonal
+            if (i != matrix.length - 1 - i) //i+j = n-1 therefore j = n-1-i
+                sum += matrix[i][matrix.length - 1 - i];
+
         }
-
         return sum;
     }
 }
