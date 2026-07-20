@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/samTheJavaDev/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/samTheJavaDev/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0238-product-of-array-except-self](https://github.com/samTheJavaDev/LeetCode/tree/master/0238-product-of-array-except-self) |
+| [0867-transpose-matrix](https://github.com/samTheJavaDev/LeetCode/tree/master/0867-transpose-matrix) |
 | [0912-sort-an-array](https://github.com/samTheJavaDev/LeetCode/tree/master/0912-sort-an-array) |
 | [1572-matrix-diagonal-sum](https://github.com/samTheJavaDev/LeetCode/tree/master/1572-matrix-diagonal-sum) |
 | [1929-concatenation-of-array](https://github.com/samTheJavaDev/LeetCode/tree/master/1929-concatenation-of-array) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/samTheJavaDev/LeetCode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/samTheJavaDev/LeetCode/tree/master/0059-spiral-matrix-ii) |
+| [0867-transpose-matrix](https://github.com/samTheJavaDev/LeetCode/tree/master/0867-transpose-matrix) |
 | [1929-concatenation-of-array](https://github.com/samTheJavaDev/LeetCode/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/samTheJavaDev/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## String
@@ -80,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/samTheJavaDev/LeetCode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/samTheJavaDev/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0074-search-a-2d-matrix](https://github.com/samTheJavaDev/LeetCode/tree/master/0074-search-a-2d-matrix) |
+| [0867-transpose-matrix](https://github.com/samTheJavaDev/LeetCode/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/samTheJavaDev/LeetCode/tree/master/1572-matrix-diagonal-sum) |
 ## Binary Search
 |  |
