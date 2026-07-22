@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/samTheJavaDev/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/samTheJavaDev/LeetCode/tree/master/0088-merge-sorted-array) |
+| [0242-valid-anagram](https://github.com/samTheJavaDev/LeetCode/tree/master/0242-valid-anagram) |
 | [0912-sort-an-array](https://github.com/samTheJavaDev/LeetCode/tree/master/0912-sort-an-array) |
 ## Heap (Priority Queue)
 |  |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/samTheJavaDev/LeetCode/tree/master/0242-valid-anagram) |
 | [0657-robot-return-to-origin](https://github.com/samTheJavaDev/LeetCode/tree/master/0657-robot-return-to-origin) |
 | [1108-defanging-an-ip-address](https://github.com/samTheJavaDev/LeetCode/tree/master/1108-defanging-an-ip-address) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/samTheJavaDev/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -90,4 +92,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/samTheJavaDev/LeetCode/tree/master/0074-search-a-2d-matrix) |
+## Hash Table
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/samTheJavaDev/LeetCode/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
