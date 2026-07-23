@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/samTheJavaDev/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0867-transpose-matrix](https://github.com/samTheJavaDev/LeetCode/tree/master/0867-transpose-matrix) |
 | [0912-sort-an-array](https://github.com/samTheJavaDev/LeetCode/tree/master/0912-sort-an-array) |
+| [1380-lucky-numbers-in-a-matrix](https://github.com/samTheJavaDev/LeetCode/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/samTheJavaDev/LeetCode/tree/master/1572-matrix-diagonal-sum) |
 | [1929-concatenation-of-array](https://github.com/samTheJavaDev/LeetCode/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/samTheJavaDev/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/samTheJavaDev/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0074-search-a-2d-matrix](https://github.com/samTheJavaDev/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0867-transpose-matrix](https://github.com/samTheJavaDev/LeetCode/tree/master/0867-transpose-matrix) |
+| [1380-lucky-numbers-in-a-matrix](https://github.com/samTheJavaDev/LeetCode/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/samTheJavaDev/LeetCode/tree/master/1572-matrix-diagonal-sum) |
 ## Binary Search
 |  |
