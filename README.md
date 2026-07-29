@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/samTheJavaDev/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/samTheJavaDev/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/samTheJavaDev/LeetCode/tree/master/0242-valid-anagram) |
+| [0389-find-the-difference](https://github.com/samTheJavaDev/LeetCode/tree/master/0389-find-the-difference) |
 | [0628-maximum-product-of-three-numbers](https://github.com/samTheJavaDev/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0912-sort-an-array](https://github.com/samTheJavaDev/LeetCode/tree/master/0912-sort-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/samTheJavaDev/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/samTheJavaDev/LeetCode/tree/master/0242-valid-anagram) |
+| [0389-find-the-difference](https://github.com/samTheJavaDev/LeetCode/tree/master/0389-find-the-difference) |
 | [0657-robot-return-to-origin](https://github.com/samTheJavaDev/LeetCode/tree/master/0657-robot-return-to-origin) |
 | [1108-defanging-an-ip-address](https://github.com/samTheJavaDev/LeetCode/tree/master/1108-defanging-an-ip-address) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/samTheJavaDev/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -109,4 +111,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/samTheJavaDev/LeetCode/tree/master/0242-valid-anagram) |
+| [0389-find-the-difference](https://github.com/samTheJavaDev/LeetCode/tree/master/0389-find-the-difference) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0389-find-the-difference](https://github.com/samTheJavaDev/LeetCode/tree/master/0389-find-the-difference) |
 <!---LeetCode Topics End-->
