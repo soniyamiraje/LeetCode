@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0628-maximum-product-of-three-numbers](https://github.com/samTheJavaDev/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
+| [2235-add-two-integers](https://github.com/samTheJavaDev/LeetCode/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/samTheJavaDev/LeetCode/tree/master/2469-convert-the-temperature) |
 | [2652-sum-multiples](https://github.com/samTheJavaDev/LeetCode/tree/master/2652-sum-multiples) |
 ## Prefix Sum
