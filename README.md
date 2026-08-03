@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/samTheJavaDev/LeetCode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/samTheJavaDev/LeetCode/tree/master/0059-spiral-matrix-ii) |
+| [0258-add-digits](https://github.com/samTheJavaDev/LeetCode/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/samTheJavaDev/LeetCode/tree/master/0412-fizz-buzz) |
 | [0657-robot-return-to-origin](https://github.com/samTheJavaDev/LeetCode/tree/master/0657-robot-return-to-origin) |
 | [0867-transpose-matrix](https://github.com/samTheJavaDev/LeetCode/tree/master/0867-transpose-matrix) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/samTheJavaDev/LeetCode/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/samTheJavaDev/LeetCode/tree/master/0412-fizz-buzz) |
 | [0628-maximum-product-of-three-numbers](https://github.com/samTheJavaDev/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [2235-add-two-integers](https://github.com/samTheJavaDev/LeetCode/tree/master/2235-add-two-integers) |
@@ -121,4 +123,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/samTheJavaDev/LeetCode/tree/master/0389-find-the-difference) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/samTheJavaDev/LeetCode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
