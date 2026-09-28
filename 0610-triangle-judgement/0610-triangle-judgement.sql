@@ -1,5 +1,5 @@
 # Write your MySQL query statement below
-select x, y, z, 
+select *, 
     case 
         when x + y > z
         and y + z > x
